@@ -4,6 +4,8 @@
 
 **Why (one line):** _the problem this solves / business reason_
 
+**Depends on / merge after:** _PR links in any repo that must merge or deploy first, or_ **none**
+
 ## 🚦 Review Routing
 
 **Lane:** ⬜️ trivial-self-merge · ⬜️ announce-then-merge · ✅ standard · ⬜️ touches-risk-surface
@@ -19,6 +21,18 @@
 ✅ none
 
 > Any box ticked above → the lane is `touches-risk-surface` and CODEOWNERS review applies, regardless of size.
+
+## 🎯 Merge vs release criteria
+
+_Split the ticket's acceptance criteria. Reviewers check the first list; the second is tracked to done after merge._
+
+**Met by this PR:**
+
+- _criterion → where (file, test, or evidence)_
+
+**After merge** (deploy, staging run, admin setting, another repo's PR): **owner · where tracked**
+
+- _none_
 
 ## 📦 Type of Change
 
@@ -45,6 +59,8 @@ _For non-obvious decisions, include the **why** — especially for AI-authored c
 ## 🚀 Deploy Notes
 
 _Migrations, env vars, queue restarts, cache clears, one-off commands — anything that must happen on deploy. Default:_ **none**
+
+**How to revert:** _revert the PR · or the steps, if a migration, flag, or data change makes a plain revert unsafe_
 
 ## 🧪 Testing
 
